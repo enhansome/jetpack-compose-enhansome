@@ -19,7 +19,7 @@
             "open_issues": 38,
             "owner": "Gurupreet",
             "repo": "ComposeCookBook",
-            "stars": 6895,
+            "stars": 6894,
             "topics": [
               "android",
               "android-ui",
@@ -46,7 +46,7 @@
             "id": 256589781,
             "language": "Kotlin",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T18:07:30Z",
+            "last_commit": "2026-11-29T09:23:14Z",
             "open_issues": 64,
             "owner": "androidx",
             "repo": "androidx",
@@ -177,7 +177,7 @@
                 "open_issues": 54,
                 "owner": "raamcosta",
                 "repo": "compose-destinations",
-                "stars": 3385,
+                "stars": 3386,
                 "topics": [
                   "android",
                   "android-library",
@@ -209,7 +209,7 @@
                 "open_issues": 196,
                 "owner": "adrielcafe",
                 "repo": "voyager",
-                "stars": 3088,
+                "stars": 3089,
                 "topics": [
                   "android",
                   "android-compose",
@@ -250,7 +250,7 @@
                 "open_issues": 77,
                 "owner": "bumble-tech",
                 "repo": "appyx",
-                "stars": 1265,
+                "stars": 1266,
                 "topics": [
                   "android",
                   "android-architecture",
@@ -432,7 +432,7 @@
             "open_issues": 18,
             "owner": "google",
             "repo": "accompanist",
-            "stars": 7850,
+            "stars": 7852,
             "topics": [
               "android-library",
               "jetpack-compose"
@@ -579,7 +579,7 @@
             "open_issues": 13,
             "owner": "adrielcafe",
             "repo": "lyricist",
-            "stars": 813,
+            "stars": 814,
             "topics": [
               "android",
               "android-library",
@@ -1523,7 +1523,7 @@
             "open_issues": 10,
             "owner": "android",
             "repo": "compose-samples",
-            "stars": 23590,
+            "stars": 23592,
             "topics": [
               "android",
               "jetpack-compose",
@@ -1548,7 +1548,7 @@
             "open_issues": 76,
             "owner": "android",
             "repo": "sunflower",
-            "stars": 17729,
+            "stars": 17728,
             "topics": []
           },
           "first_seen": "2026-08-28T13:37:53.075Z"
@@ -1601,7 +1601,7 @@
             "open_issues": 18,
             "owner": "vinaygaba",
             "repo": "Learn-Jetpack-Compose-By-Example",
-            "stars": 3444,
+            "stars": 3443,
             "topics": [
               "android",
               "android-ui",
@@ -1633,7 +1633,7 @@
             "open_issues": 8,
             "owner": "wangzhishou",
             "repo": "OneBox",
-            "stars": 1207,
+            "stars": 1209,
             "topics": [
               "ai",
               "ai-agent",
@@ -2269,11 +2269,11 @@
             "id": 293498508,
             "language": "Kotlin",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T03:02:47Z",
-            "open_issues": 25,
+            "last_commit": "2026-11-28T19:29:05Z",
+            "open_issues": 27,
             "owner": "JetBrains",
             "repo": "compose-multiplatform",
-            "stars": 19503,
+            "stars": 19505,
             "topics": [
               "android",
               "awt",
@@ -2394,7 +2394,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T09:39:24.548Z",
+    "last_updated": "2026-11-29T09:41:46.086Z",
     "original_repository_info": {
       "archived": false,
       "description": "📝 A curated list of awesome Jetpack Compose libraries, projects, articles and resources",
@@ -2403,7 +2403,7 @@
       "language": "Kotlin",
       "license": null,
       "last_commit": "2026-10-18T03:07:43Z",
-      "open_issues": 39,
+      "open_issues": 40,
       "owner": "jetpack-compose",
       "repo": "jetpack-compose-awesome",
       "stars": 2622,
