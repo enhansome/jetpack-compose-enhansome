@@ -46,11 +46,11 @@
             "id": 256589781,
             "language": "Kotlin",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-30T05:28:38Z",
+            "last_commit": "2026-12-01T18:18:53Z",
             "open_issues": 64,
             "owner": "androidx",
             "repo": "androidx",
-            "stars": 6154,
+            "stars": 6155,
             "topics": [
               "android",
               "jetpack",
@@ -111,7 +111,7 @@
             "open_issues": 63,
             "owner": "pedrovgs",
             "repo": "Shot",
-            "stars": 1205,
+            "stars": 1206,
             "topics": [
               "android",
               "gradle-plugin",
@@ -432,7 +432,7 @@
             "open_issues": 18,
             "owner": "google",
             "repo": "accompanist",
-            "stars": 7854,
+            "stars": 7857,
             "topics": [
               "android-library",
               "jetpack-compose"
@@ -456,7 +456,7 @@
             "open_issues": 9,
             "owner": "skydoves",
             "repo": "landscapist",
-            "stars": 2589,
+            "stars": 2588,
             "topics": [
               "android",
               "compose",
@@ -579,7 +579,7 @@
             "open_issues": 13,
             "owner": "adrielcafe",
             "repo": "lyricist",
-            "stars": 814,
+            "stars": 815,
             "topics": [
               "android",
               "android-library",
@@ -726,7 +726,7 @@
                 "open_issues": 8,
                 "owner": "DanielMartinus",
                 "repo": "Konfetti",
-                "stars": 3393,
+                "stars": 3392,
                 "topics": [
                   "android",
                   "android-animation",
@@ -758,7 +758,7 @@
                 "open_issues": 31,
                 "owner": "MohamedRejeb",
                 "repo": "compose-rich-editor",
-                "stars": 1874,
+                "stars": 1872,
                 "topics": [
                   "android",
                   "android-library",
@@ -800,7 +800,7 @@
                 "open_issues": 31,
                 "owner": "saket",
                 "repo": "telephoto",
-                "stars": 1576,
+                "stars": 1575,
                 "topics": [
                   "android",
                   "compose",
@@ -1519,11 +1519,11 @@
             "id": 211288349,
             "language": "Kotlin",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-25T16:27:51Z",
-            "open_issues": 10,
+            "last_commit": "2026-12-01T17:45:48Z",
+            "open_issues": 11,
             "owner": "android",
             "repo": "compose-samples",
-            "stars": 23595,
+            "stars": 23594,
             "topics": [
               "android",
               "jetpack-compose",
@@ -1548,7 +1548,7 @@
             "open_issues": 76,
             "owner": "android",
             "repo": "sunflower",
-            "stars": 17728,
+            "stars": 17725,
             "topics": []
           },
           "first_seen": "2026-08-28T13:37:53.075Z"
@@ -1601,7 +1601,7 @@
             "open_issues": 18,
             "owner": "vinaygaba",
             "repo": "Learn-Jetpack-Compose-By-Example",
-            "stars": 3443,
+            "stars": 3440,
             "topics": [
               "android",
               "android-ui",
@@ -1629,11 +1629,11 @@
             "id": 1327506365,
             "language": "Kotlin",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-30T00:37:41Z",
-            "open_issues": 8,
+            "last_commit": "2026-11-30T14:13:40Z",
+            "open_issues": 9,
             "owner": "wangzhishou",
             "repo": "OneBox",
-            "stars": 1209,
+            "stars": 1221,
             "topics": [
               "ai",
               "ai-agent",
@@ -1923,7 +1923,7 @@
             "open_issues": 0,
             "owner": "alexjlockwood",
             "repo": "compose-multiplatform-2048",
-            "stars": 471,
+            "stars": 472,
             "topics": []
           },
           "first_seen": "2026-08-28T13:37:53.075Z"
@@ -2269,11 +2269,11 @@
             "id": 293498508,
             "language": "Kotlin",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-30T10:23:17Z",
-            "open_issues": 27,
+            "last_commit": "2026-12-01T17:35:55Z",
+            "open_issues": 25,
             "owner": "JetBrains",
             "repo": "compose-multiplatform",
-            "stars": 19508,
+            "stars": 19507,
             "topics": [
               "android",
               "awt",
@@ -2394,7 +2394,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T10:51:47.210Z",
+    "last_updated": "2026-12-01T18:23:30.189Z",
     "original_repository_info": {
       "archived": false,
       "description": "📝 A curated list of awesome Jetpack Compose libraries, projects, articles and resources",
